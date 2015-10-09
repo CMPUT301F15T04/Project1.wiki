@@ -1,4 +1,16 @@
 # Terms Used
+1. Owner - To have or hold as property (Merriam Webster)  
+2. Inventory - An itemized list of current assets (Merriam Webster)  
+3. Category -  A division within a system of classification (Merriam Webster)  
+4. Server - A computer that makes services, as access to data files, programs, and peripheral devices, available to workstations on a network (Dictionary Reference )  
+5. Profile - A set of data often in graphic form portraying the significant features of something/something (Merriam Webster)  
+6. System - An organised or established procedure (Merriam Webster)  
+7.. User - A person or thing that uses something (Merriam Webster)  
+8. Friend - One that is of the same nation, party, or group (Merriam Webster)  
+9. Username - A sequence of characters that identifies a user when logging onto a computer or Web site (Merriam Webster)  
+10. Borrower - To take and use up (something) with the promise to give back something of equal value (Merriam Webster)  
+11. Trade - A customary course of action (Merriam Webster)  
+12. Connectivity  - The ability to link to and communicate with other computer systems, electronic devices, software, or the internet (Dictionary Reference)
 
 # Competing Products
 [Team  1](https://github.com/CMPUT301F15T01/YesWeCandroid)
