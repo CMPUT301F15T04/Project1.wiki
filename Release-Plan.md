@@ -27,6 +27,7 @@
         i. Initial Ideas for video demo should be developed here.  
     f. Have software instances for reuse  
     g. Use-Cases to be added by Project Deadline 4:  
+
         i. AddOwnerItem  
         ii. RemoveOwnerItem  
         iii. EditOwnerItem  
@@ -43,8 +44,10 @@
         xiv. BrowseTradesAsOwner  
         xv. BrowseTradesAsBorrower  
         xvi. BrowseAllTrades  
+
     h. We should be able to trade with anyone at this stage of development, regardless of friend status, this makes it so that we can then specify whether we can even trade at the moment.  
-    i. Use –Cases Stretch Goals
+    i. Use –Cases Stretch Goals  
+
         i. BrowseFriendInventory  
         ii. OfferTradeFriend  
 
@@ -56,6 +59,7 @@
         i. This should not be left to now, the design document will be begun when we start development and slowly iterated on throughout development.  
     e. Begin work on Video Demo  
     f. Use-Cases to be completed by Project Part 5 Deadline:  
+
         i. BrowseFriendInventory  
         ii. OfferTradeFriend  
         iii. NotifyTradeOffer  
