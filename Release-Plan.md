@@ -48,8 +48,9 @@
     h. We should be able to trade with anyone at this stage of development, regardless of friend status, this makes it so that we can then specify whether we can even trade at the moment.  
     i. Use –Cases Stretch Goals  
 
-        i. BrowseFriendInventory  
-        ii. OfferTradeFriend  
+        i. BrowseFriendInventoryText  
+        ii. BrowseFriendInventoryCategory  
+        iii. OfferTradeFriend  
 
 5. **Assignment Part 4: Nov 6th 2015**  
     a. Take TA feedback and final things should be in shape  
@@ -60,17 +61,18 @@
     e. Begin work on Video Demo  
     f. Use-Cases to be completed by Project Part 5 Deadline:  
 
-        i. BrowseFriendInventory  
-        ii. OfferTradeFriend  
-        iii. NotifyTradeOffer  
-        iv. OwnerCounterOffer/BorrowerCounterOffer  
-        v. EnlargePhotograph  
-        vi. ImageSizeTooBig  
-        vii. PhotoInventoryDownload  
-        viii. MakeInventoryOffline  
-        ix. MakeTradeOffline  
-        x. OfflineBrowserFriendCache  
-        xi. BooleanDownloadImagePreference  
+        i. BrowseFriendInventoryText  
+        ii. BrowseFriendInventoryCategory  
+        iii. OfferTradeFriend  
+        iv. NotifyTradeOffer  
+        v. OwnerCounterOffer/BorrowerCounterOffer  
+        vi. EnlargePhotograph  
+        vii. ImageSizeTooBig  
+        viii. PhotoInventoryDownload  
+        ix. MakeInventoryOffline  
+        x. MakeTradeOffline  
+        xi. OfflineBrowserFriendCache  
+        xii. BooleanDownloadImagePreference  
 
 6. **Assignment Part 5: Nov 30th 2015**  
     a. App complete  
