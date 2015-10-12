@@ -14,7 +14,7 @@ Owner knows the name, quality, quantity, category , is tradable and comments, (o
 **Postcondition**  
 On success item will be added to the inventory  
 **Exception**  
-Invalid input, unable to connect to server (prompt offline user case)  
+Invalid input, unable to connect to server (prompt offline use case)  
 **Related User Stories**  
 US01.01.01, US01.03.01, US01.06.01, US01.07.01, US03.02.01, US06.01.01, US06.02.01, US06.03.01, US09.01.01  
 **Basic Flow**  
@@ -44,7 +44,7 @@ Owner know the name of the item they want to remove
 **Postcondition**
 On success the item will be removed from inventory  
 **Exception**  
-No item in the list, unable to connect to server (prompt offline user case)  
+No item in the list, unable to connect to server (prompt offline use case)  
 **Related User Story**  
 US01.01.01, US01.05.01  
 **Basic Flow**  
@@ -65,7 +65,7 @@ Owner knows name of item they want to edit
 **Postcondition**  
 On success item information is changed to new  
 **Exception**  
-Invalid parameter, unable to connect to server (prompt offline user case)  
+Invalid parameter, unable to connect to server (prompt offline use case)  
 **Related User Story**  
 US01.01.01, US01.03.01, US01.04.01, US03.02.01, US06.01.01, US06.02.01, US06.03.01, US06.03.01, US09.01.01  
 **Basic Flow**  
@@ -297,9 +297,9 @@ Select item to make offer and possess/select 0 or more items
 **Postcondition**  
 Offer submitted to the owner  
 **Exception**  
-Cancel Trade, No connectivity (prompt offline user case)  
+Cancel Trade, No connectivity (prompt offline use case)  
 **Related User Stories**  
-US03.01.01, US03.05.01, US03.06.01, US06.02.01, US09.02.01  
+US04.01.01, US04.05.01, US04.06.01, US06.02.01, US09.02.01  
 **Basic Flow**  
 1.0: System pulls up Borrower inventory  
 2.0: Borrower selects an item from personal inventory for trade, with the option to offer no items  
@@ -325,13 +325,13 @@ Owner is notified of Offer
 **Exception**  
   
 **Related User Stories**  
-US03.02.01  
+US04.02.01  
 **Basic Flow**  
 1.0: System detects new offer from Borrower  
 2.0: System displays a message to Owner about new offer  
 
 ### UC04.03
-**User Case Name**  
+**Use Case Name**  
 OwnerTradeVerdict  
 **Participating Actors**  
 Owner  
@@ -346,7 +346,7 @@ Trade is accepted or declined
 **Exception**  
   
 **Related User Stories**  
-US03.03.01, US06.02.01  
+US04.03.01, US06.02.01  
 **Basic Flow**  
 1.0 System notifies owner about the offer  
 2.0 User clicks on the notification.  
@@ -354,7 +354,7 @@ US03.03.01, US06.02.01
 4.0 Owner accepts or decline the offer  
 
 ### UC04.04
-**User Case Name**  
+**Use Case Name**  
 OwnerCounterOffer  
 **Participating Actors**  
 Borrower, Owner  
@@ -365,16 +365,16 @@ Owner declined previous offer made by borrower
 **Precondition**  
 Owner declined previous offer made by borrower  
 **Postcondition**  
-Submit new counter offer,cancel trade , no connectivity (prompt offline user case)  
+Submit new counter offer,cancel trade , no connectivity (prompt offline use case)  
 **Exception**  
   
 **Related User Story**  
-US03.04.01, US03.05.01, US03.06.01, US06.02.01, US09.02.01  
+US04.04.01, US04.05.01, US04.06.01, US06.02.01, US09.02.01  
 **Basic Flow**  
 1.0: 
 
 ### UC04.05
-**User Case Name**  
+**Use Case Name**  
 OfferAuthenticated   
 **Participating Actors**  
 Owner and Borrower  
@@ -389,13 +389,13 @@ Both parties received an email telling them the trade was successful as well as 
 **Exception**  
   
 **Related User Story**  
-US03.07.01  
+US04.07.01  
 **Basic Flow**  
 1.0: System obtains profile information on Borrower and Owner  
 2.0: System sends trade success message and contact information to Owner and Borrower  
 
 ### UC04.06
-**User Case Name**  
+**Use Case Name**  
 BrowseTradesAsOwner  
 **Participating Actors**  
 Profile User  
@@ -410,12 +410,12 @@ Trades by category are displayed
 **Exception**  
   
 **Related User Story**  
-US03.08.01, US03.09.01  
+US04.08.01, US04.09.01  
 **Basic Flow**  
 1.0: System checks if Owner wants to see current trades or past trades  
 
 ### UC04.07
-**User Case Name**  
+**Use Case Name**  
 BrowseTradesAsBorrower  
 **Participating Actors**  
 Borrower  
@@ -438,7 +438,7 @@ US04.08.01, US04.09.01
 4.0 System displays all the trades as borrower  
 
 ### UC04.08
-**User Case Name**  
+**Use Case Name**  
 BrowseAllTrades  
 **Participating Actors**  
 Owner  
@@ -460,7 +460,7 @@ US04.08.01, US04.09.01
 
 ## Photographs Of Items
 ### UC05.01
-**User Case Name**  
+**Use Case Name**  
 EnlargePhotograph  
 **Participating Actors**  
 Owner  
@@ -481,7 +481,7 @@ US06.02.01
 2.0 System displays the enlarged photograph   
 
 ### UC05.02
-**User Case Name**  
+**Use Case Name**  
 ImageSizeTooBig  
 **Participating Actors**  
 SysAdmin  
@@ -506,7 +506,7 @@ US06.04.01
 6.0 System notifies the user of the big image size  
 
 ### UC06.03
-**User Case Name**  
+**Use Case Name**  
 PhotoInventoryDownload  
 **Participating Actors**  
 Borrower  
@@ -532,7 +532,7 @@ US06.05.01, US10.01.01
 
 ## Offline Behaviour
 ### UC07.01
-**User Case Name**  
+**Use Case Name**  
 MakeInventoryOffline  
 **Participating Actor**  
 Owner  
@@ -555,7 +555,7 @@ New inventory is waiting to be pushed
 4.0 System saves changes to the inventory  
 
 ### UC07.02
-**User Case Name**  
+**Use Case Name**  
 MakeTradeOffline  
 **Participating Actor**  
 Owner  
@@ -577,7 +577,7 @@ No connectivity and user made trade offer
 5.0 Owner offers a trade  
 
 ### UC07.03
-**User Case Name**  
+**Use Case Name**  
 OfflineBrowseFriendCache  
 **Participating Actor**  
 Owner  
@@ -593,7 +593,7 @@ Friend was not recently viewed
 US09.03.01  
 
 ### UC07.04
-**User Case Name**  
+**Use Case Name**  
 BooleanDownloadImagePreference  
 **Participating Actor**  
 Owner  
@@ -616,7 +616,7 @@ US10.01.01
 
 ## Configuration
 ### UC08.05
-**User Case Name**  
+**Use Case Name**  
 CreateAccount  
 **Participating Actor**  
 User  
