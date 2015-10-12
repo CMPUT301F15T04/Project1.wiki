@@ -10,7 +10,7 @@
     g. Choose a License (Apache 2)  
     h. Begin Prototype Development  
 
-3. **Assignment Part 2 deadline: Oct. 9th 2015 COMPLETE**  
+3. **Assignment Part 2 Oct. 9th 2015 COMPLETE**  
     a. Have a name ready for our title.  
     b. Take Feedback from Project Part 2 from Ian  
     c. Create an initial UML model for our app design where we create our classes, attributes and methods that would initially link together, though it can and will be changed over the course of the project. (will most likely be done in DIA and submitted as an .svg  
