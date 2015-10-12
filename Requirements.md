@@ -45,7 +45,7 @@ Owner know the name of the item they want to remove
 On success the item will be removed from inventory  
 **Exception**  
 No item in the list, unable to connect to server (prompt offline use case)  
-**Related User Story**  
+**Related User Stories**  
 US01.01.01, US01.05.01  
 **Basic Flow**  
 1.0: Owner selects item in inventory to delete.  
@@ -66,7 +66,7 @@ Owner knows name of item they want to edit
 On success item information is changed to new  
 **Exception**  
 Invalid parameter, unable to connect to server (prompt offline use case)  
-**Related User Story**  
+**Related User Stories**  
 US01.01.01, US01.03.01, US01.04.01, US03.02.01, US06.01.01, US06.02.01, US06.03.01, US06.03.01, US09.01.01  
 **Basic Flow**  
 1.0 Owner selects the Edit option  
@@ -89,7 +89,7 @@ Owner wants to look at inventory
 A list of owner item is displayed  
 **Exception**  
   
-**Related User Story**  
+**Related User Stories**  
 US01.02.01, US01.03.01, US06.02.01  
 **Basic Flow**  
 1.0: System finds all items in owners inventory  
@@ -111,7 +111,7 @@ Owner wants to know item details
 On success item details are shown  
 **Exception**  
   
-**Related User Story**  
+**Related User Stories**  
 US01.03.01, US06.02.01  
 **Basic Flow**  
 1.0  Owner selects the item  
@@ -155,7 +155,7 @@ Friend exists and on Friend’s profile page
 On success friend is added as a friend  
 **Exception**  
 Friend not exist, Friend reject “Friend Request”  
-**Related User Story**  
+**Related User Stories**  
 US02.02.01  
 **Basic Flow**  
 1.0 Owner selects “Find Friend” option  
@@ -179,7 +179,7 @@ Owner is friends with the friend
 On success friend is removed from friend list  
 **Exception**  
 Owner is not friends with the other user  
-**Related User Story**  
+**Related User Stories**  
 US02.03.01  
 **Basic Flow**  
 1.0 Owner selects “Find Friend” option or selects the friend from their friend list.  
@@ -226,7 +226,7 @@ User must have a profile
 User updated profile   
 **Exception**  
 Invalid input  
-**Related User Story**  
+**Related User Stories**  
 US02.04.01, US10.02.01  
 **Basic Flow**  
 1.0 Owner selects “Edit Profile” option  
@@ -368,7 +368,7 @@ Owner declined previous offer made by borrower
 Submit new counter offer,cancel trade , no connectivity (prompt offline use case)  
 **Exception**  
   
-**Related User Story**  
+**Related User Stories**  
 US04.04.01, US04.05.01, US04.06.01, US06.02.01, US09.02.01  
 **Basic Flow**  
 1.0: 
@@ -388,7 +388,7 @@ Trade is accepted by both parties
 Both parties received an email telling them the trade was successful as well as contact information from each person’s profile (phone number / emails / etc) to continue the trade in real life  
 **Exception**  
   
-**Related User Story**  
+**Related User Stories**  
 US04.07.01  
 **Basic Flow**  
 1.0: System obtains profile information on Borrower and Owner  
@@ -409,7 +409,7 @@ Owner hit “Browse Trade” option
 Trades by category are displayed  
 **Exception**  
   
-**Related User Story**  
+**Related User Stories**  
 US04.08.01, US04.09.01  
 **Basic Flow**  
 1.0: System checks if Owner wants to see current trades or past trades  
@@ -419,7 +419,7 @@ US04.08.01, US04.09.01
 BrowseTradesAsBorrower  
 **Participating Actors**  
 Borrower  
-**Goal**
+**Goal**  
 Browse trades as a borrower  
 **Trigger**  
 Owner hits “Browse trade as Borrower” option  
@@ -505,7 +505,7 @@ US06.04.01
 5.0 Owner selects takes a photo or chooses a photo  
 6.0 System notifies the user of the big image size  
 
-### UC06.03
+### UC05.03
 **Use Case Name**  
 PhotoInventoryDownload  
 **Participating Actors**  
@@ -546,7 +546,7 @@ No connectivity and user made trade item
 New inventory is waiting to be pushed  
 **Exception**  
   
-**Related User Story**  
+**Related User Stories**  
   
 **Basic Flow**  
 1.0 Owner tries to add, edit or remove item from inventory when offline by clicking on one of the options  
@@ -567,7 +567,7 @@ Owner made trade when no connectivity
 No connectivity and user made trade offer  
 **Exception**  
   
-**Related User Story**  
+**Related User Stories**  
   
 **Basic Flow**  
 1.0 Owner opens inventory and selects the item they want to trade  
@@ -589,7 +589,7 @@ No connectivity, Owner view Friend inventory
 Owner previous visited Friend’s inventory, no connectivity  
 **Exception**  
 Friend was not recently viewed  
-**Related User Story**  
+**Related User Stories**  
 US09.03.01  
 
 ### UC07.04
@@ -607,7 +607,7 @@ Owner decides to download an image
 Image is either downloaded or not downloaded   
 **Exception**  
 No memory available on device, no connectivity  
-**Related User Story**  
+**Related User Stories**  
 US10.01.01  
 **Basic Flow**  
 1.0 User goes to settings > photo settings  
@@ -615,7 +615,7 @@ US10.01.01
 3.0 Owner selects if they want to be able to download images or not  
 
 ## Configuration
-### UC08.05
+### UC08.01
 **Use Case Name**  
 CreateAccount  
 **Participating Actor**  
@@ -630,7 +630,7 @@ User has downloaded the app
 On success an account is created for the owner  
 **Exception**  
 Invalid Information provided, no internet connection  
-**Related User Story**  
+**Related User Stories**  
   
 **Basic Flow**  
 1.0 User opens the app and selects “Create Account” option  
