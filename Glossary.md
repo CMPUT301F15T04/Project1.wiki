@@ -12,6 +12,10 @@
 11. Trade - A customary course of action (Merriam Webster)  
 12. Connectivity  - The ability to link to and communicate with other computer systems, electronic devices, software, or the internet (Dictionary Reference)
 
+# Licensing
+
+This software is being developed under the Apache 2.0 license. You can read the LICENSE file in our repo or visit [this link](http://www.apache.org/licenses/LICENSE-2.0) for more info.
+
 # Competing Products
 [Team  1](https://github.com/CMPUT301F15T01/YesWeCandroid)
 [Team  2](https://github.com/CMPUT301F15T02/Xperts)
