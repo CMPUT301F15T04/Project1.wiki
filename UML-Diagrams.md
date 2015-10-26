@@ -1,0 +1,1 @@
+![UML Diagram for Part 3 of Project: Group 4](https://github.com/CMPUT301F15T04/Project1/blob/master/docs/UML/MasterUML.svg)
