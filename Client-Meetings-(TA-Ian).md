@@ -11,12 +11,20 @@ Attendance: No people are missing
 Storyboard (Create a UI mockup) + Storyboard (Upload it) = Hook that up to Wiki  
 Storyboard: attempt to resize it,etc (play around with it)  
 TestCase Done and uploaded in the "docs" folder  
-NextCheck point: Start on code (make skeleton code) while work on UML  
+Next Checkpoint: Start on code (make skeleton code) while work on UML  
 Skeleton Code: USE MVC, Singletons (controller that handles interaction between objects)  
 
-**October 19**
+**October 19**  
 Attendance: No people are missing  
 Feedback changes due 1 week after due date  
 Look into singleton  
 Good start on UML  
 Update Notes on wiki page  
+
+**October 26**  
+Attendance: All people accounted for  
+Ian: "Was example UML MVC layout used?" Us: "Yes"  
+Divide up work and start coding  
+Some talk about XML UI layout  
+Keep glossary, UML, and use cases updated  
+Test cases for use cases need to do UI testing
