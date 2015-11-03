@@ -28,3 +28,11 @@ Divide up work and start coding
 Some talk about XML UI layout  
 Keep glossary, UML, and use cases updated  
 Test cases for use cases need to do UI testing
+
+**November 2**
+Attendance: All people accounted for
+UML wasn't bad, just if it was incorrect, and we fixed that. Try to get MVC triangles fixed up
+Started project but ran into some bugs ATM
+Server stuff left to Next CP
+Did most of Trade and Inventory done (Minus Server Stuff)
+Roles have been given in the Issue tracker for CP 4
