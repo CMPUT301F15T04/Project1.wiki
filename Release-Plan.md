@@ -73,7 +73,7 @@
         x. MakeTradeOffline  
         xi. OfflineBrowserFriendCache  
         xii. BooleanDownloadImagePreference  
-Week-by-Week Breakdown till Part 5 is due:
+**Week-by-Week Breakdown till Part 5 is due:**
 1.	Nov 7th-Nov 13th  
 a.	Respond to TA feedback and begin work for Project Part 5
 b.	Begin some refining polish work
