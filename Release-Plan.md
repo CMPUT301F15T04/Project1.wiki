@@ -80,7 +80,7 @@
 
    b.	   Begin some refining polish work
 
-   c.	   Use Cases to be finished:
+   c.	   **Use Cases to be finished by End of Week:**
    
    i.	   OfferTradeFriend
    
@@ -96,7 +96,7 @@
 
    c.	   If Use Cases for previous week not finished, please finish by Sunday Nov 15th
 
-   d.	   Use cases to be finished by End of Week
+   d.	   **Use cases to be finished by End of Week:**
 
    i.	   BrowseFriendInventoryText
 
@@ -114,7 +114,7 @@
 
    b.	   Final Polish work should be happening
 
-   c.	   Use Cases to be Finished:
+   c.	   **Use Cases to be Finished by End of Week:**
 
    i.	   EnlargePhotograph
    
