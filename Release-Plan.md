@@ -88,15 +88,15 @@
    
    iii.	   OwnerCounterOffer/BorrowerCounterOffer
 
-2.	Nov 14th-Nov 20th
+   2.	   Nov 14th-Nov 20th
 
-a.	Finalize TA feedback by Monday November 16th
+   a.	   Finalize TA feedback by Monday November 16th
 
-b.	Major Polishing work should be done here
+   b.	   Major Polishing work should be done here
 
-c.	If Use Cases for previous week not finished, please finish by Sunday Nov 15th
+   c.	   If Use Cases for previous week not finished, please finish by Sunday Nov 15th
 
-d.	Use cases to be finished by End of Week
+   d.	   Use cases to be finished by End of Week
 
    i.	   BrowseFriendInventoryText
 
@@ -108,13 +108,13 @@ d.	Use cases to be finished by End of Week
 
    v.	   OfflineBrowserFriendCache
 
-3.	Nov 21st – Nov 29th
+   3.	   Nov 21st – Nov 29th
 
-a.	If previous use cases are not finished try to finish by latest Sunday November 22nd
+   a.	   If previous use cases are not finished try to finish by latest Sunday November 22nd
 
-b.	Final Polish work should be happening
+   b.	   Final Polish work should be happening
 
-c.	Use Cases to be Finished:
+   c.	   Use Cases to be Finished:
 
    i.	   EnlargePhotograph
    
@@ -122,9 +122,9 @@ c.	Use Cases to be Finished:
 
    iii.	   PhotoInventoryDownload
 
-4.	Nov 29th- 30th
+   4.	   Nov 29th- 30th
 
-a.	Final Day of work, any major issues make sure everything works
+   a.	   Final Day of work, any major issues make sure everything works
 
 6. **Assignment Part 5: Nov 30th 2015**  
     a. App complete  
