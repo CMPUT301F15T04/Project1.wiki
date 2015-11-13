@@ -74,7 +74,7 @@
         xi. OfflineBrowserFriendCache  
         xii. BooleanDownloadImagePreference  
 **Week-by-Week Breakdown till Part 5 is due:**
-   1. 	   Nov 7th-Nov 13th 
+   1. 	   **Nov 7th-Nov 13th **
  
    a.	   Respond to TA feedback and begin work for Project Part 5
 
@@ -88,7 +88,7 @@
    
       iii.	   OwnerCounterOffer/BorrowerCounterOffer
 
-   2.	   Nov 14th-Nov 20th
+   2.	  ** Nov 14th-Nov 20th**
 
    a.	   Finalize TA feedback by Monday November 16th
 
@@ -108,7 +108,7 @@
 
       v.	   OfflineBrowserFriendCache
 
-   3.	   Nov 21st – Nov 29th
+   3.	  ** Nov 21st – Nov 29th**
 
    a.	   If previous use cases are not finished try to finish by latest Sunday November 22nd
 
@@ -122,7 +122,7 @@
 
       iii.	   PhotoInventoryDownload
 
-   4.	   Nov 29th- 30th
+   4.	  ** Nov 29th- 30th**
 
    a.	   Final Day of work, any major issues make sure everything works
 
