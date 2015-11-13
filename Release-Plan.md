@@ -73,7 +73,33 @@
         x. MakeTradeOffline  
         xi. OfflineBrowserFriendCache  
         xii. BooleanDownloadImagePreference  
-
+Week-by-Week Breakdown till Part 5 is due:
+1.	Nov 7th-Nov 13th  
+a.	Respond to TA feedback and begin work for Project Part 5
+b.	Begin some refining polish work
+c.	Use Cases to be finished
+i.	OfferTradeFriend
+ii.	NotifyTradeOffer
+iii.	OwnerCounterOffer/BorrowerCounterOffer
+2.	Nov 14th-Nov 20th
+a.	Finalize TA feedback by Monday November 16th
+b.	Major Polishing work should be done here
+c.	If Use Cases for previous week not finished, please finish by Sunday Nov 15th
+d.	Use cases to be finished by End of Week
+i.	BrowseFriendInventoryText
+ii.	BrowseFriendInventoryCategory
+iii.	MakeInventoryOffline
+iv.	MakeTradeOffline
+v.	OfflineBrowserFriendCache
+3.	Nov 21st – Nov 29th
+a.	If previous use cases are not finished try to finish by latest Sunday November 22nd
+b.	Final Polish work should be happening
+c.	Use Cases to be Finished:
+i.	EnlargePhotograph
+ii.	ImageSizeTooBig
+iii.	PhotoInventoryDownload
+4.	Nov 29th- 30th
+a.	Final Day of work, any major issues make sure everything works
 6. **Assignment Part 5: Nov 30th 2015**  
     a. App complete  
     b. Lab demo starting  
