@@ -82,11 +82,11 @@
 
    c.	   **Use Cases to be finished by End of Week:**
    
-   i.	   OfferTradeFriend
+      i.	   OfferTradeFriend
    
-   ii.	   NotifyTradeOffer
+      ii.	   NotifyTradeOffer
    
-   iii.	   OwnerCounterOffer/BorrowerCounterOffer
+      iii.	   OwnerCounterOffer/BorrowerCounterOffer
 
    2.	   Nov 14th-Nov 20th
 
@@ -98,15 +98,15 @@
 
    d.	   **Use cases to be finished by End of Week:**
 
-   i.	   BrowseFriendInventoryText
+      i.	   BrowseFriendInventoryText
 
-   ii.	   BrowseFriendInventoryCategory
+      ii.	   BrowseFriendInventoryCategory
 
-   iii.	   MakeInventoryOffline
+      iii.	   MakeInventoryOffline
 
-   iv.	   MakeTradeOffline
+      iv.	   MakeTradeOffline
 
-   v.	   OfflineBrowserFriendCache
+      v.	   OfflineBrowserFriendCache
 
    3.	   Nov 21st – Nov 29th
 
@@ -116,11 +116,11 @@
 
    c.	   **Use Cases to be Finished by End of Week:**
 
-   i.	   EnlargePhotograph
+      i.	   EnlargePhotograph
    
-   ii.	   ImageSizeTooBig
+      ii.	   ImageSizeTooBig
 
-   iii.	   PhotoInventoryDownload
+      iii.	   PhotoInventoryDownload
 
    4.	   Nov 29th- 30th
 
