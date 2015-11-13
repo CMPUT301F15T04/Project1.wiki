@@ -77,10 +77,10 @@
 1.	Nov 7th-Nov 13th  
 a.	Respond to TA feedback and begin work for Project Part 5
 b.	Begin some refining polish work
-c.	Use Cases to be finished
-i.	OfferTradeFriend
-ii.	NotifyTradeOffer
-iii.	OwnerCounterOffer/BorrowerCounterOffer
+c.	Use Cases to be finished:
+   i.	   OfferTradeFriend
+   ii.	   NotifyTradeOffer
+   iii.	   OwnerCounterOffer/BorrowerCounterOffer
 2.	Nov 14th-Nov 20th
 a.	Finalize TA feedback by Monday November 16th
 b.	Major Polishing work should be done here
