@@ -15,3 +15,9 @@ SearchFriendActivity:
 * http://stackoverflow.com/questions/21329132/android-custom-dropdown-popup-menu
 * Getting Items from Menus
 * http://stackoverflow.com/questions/7201159/is-using-menuitem-getitemid-valid-in-finding-which-menuitem-is-selected-by-use
+* Getting Indexes and Strings from ListViews
+* http://stackoverflow.com/questions/4554435/how-to-get-the-index-and-string-of-the-selected-item-in-listview-in-android
+
+Cache Manager:
+* Gson Reference
+* // https://google-gson.googlecode.com/svn/trunk/gson/docs/javadocs/com/google/gson/Gson.html, 2015-09-23
