@@ -1,4 +1,17 @@
-Add Item Activity
+AddItemActivity
 * Android Spinners:
-* * http://developer.android.com/guide/topics/ui/controls/spinner.html
+* http://developer.android.com/guide/topics/ui/controls/spinner.html
 
+EditItemActivity:
+* Saving and Retrieving Spinner Positions
+* http://stackoverflow.com/questions/13431644/save-and-retrieve-selected-spinner-position
+
+myInventoryActivity:
+* Gson reference
+* https://google-gson.googlecode.com/svn/trunk/gson/docs/javadocs/com/google/gson/Gson.html, 2015-09-23
+
+SearchFriendActivity:
+* Custom Dropdown menu
+* http://stackoverflow.com/questions/21329132/android-custom-dropdown-popup-menu
+* Getting Items from Menus
+* http://stackoverflow.com/questions/7201159/is-using-menuitem-getitemid-valid-in-finding-which-menuitem-is-selected-by-use
