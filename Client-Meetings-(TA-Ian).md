@@ -40,5 +40,12 @@ Roles have been given in the Issue tracker for CP 4
 **November 16**
 Attendance: All people accounted for
 Needed Java Docs
-Mostly lost marks on documentation
+Mostly lots of marks on documentation
 Had decent amount of content
+
+**November 23rd**
+All people here
+Make sure html is finished and pushed and finish Use cases
+Some Use cases are going, some are not, a lot of the cases are half done and need the other half done in this last sprint
+just edit up the release plan for the new things
+update the UML
