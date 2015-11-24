@@ -36,3 +36,9 @@ Started project but ran into some bugs ATM
 Server stuff left to Next CP
 Did most of Trade and Inventory done (Minus Server Stuff)
 Roles have been given in the Issue tracker for CP 4
+
+**November 16**
+Attendance: All people accounted for
+Needed Java Docs
+Mostly lost marks on documentation
+Had decent amount of content
