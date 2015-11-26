@@ -23,5 +23,5 @@ Cache Manager:
 * // https://google-gson.googlecode.com/svn/trunk/gson/docs/javadocs/com/google/gson/Gson.html, 2015-09-23
 
 Spinner Widget TestCase:
-*How to implement Spinner Widget Test
-*http://wear.techbrood.com/tools/testing/activity_test.html
+* How to implement Spinner Widget Test
+* http://wear.techbrood.com/tools/testing/activity_test.html
