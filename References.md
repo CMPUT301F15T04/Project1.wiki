@@ -25,3 +25,7 @@ Cache Manager:
 Spinner Widget TestCase:
 * How to implement Spinner Widget Test
 * http://wear.techbrood.com/tools/testing/activity_test.html
+
+Instrumentation:
+* How to get Activity Status
+* http://developer.android.com/reference/android/app/Instrumentation.html
