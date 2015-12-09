@@ -662,20 +662,20 @@ None
 US1.01.01, US1.03.01, US03.02.01. US11.02.01, US11.04.01
   
 **Basic Flow**  
-1.0: System checks if the App is online
-2.1.0: Runs the draft version of add item if the app is offline
-2.1.1: System opens up a create item page to receive all initial Owner inputs relevant to the item (such as assigning categories or writing comments) with the option to save item as draft.
-2.1.2: Owner saves data, and item entry is stored as a draft item.
-2.1.3: When app gets connectivity, Owner can add draft to inventory
-2.1.4: System assigns a default geolocation for item when app gets connectivity and saves
-2.2.0: Runs regular version of add item if the app is not offline.
+1.0: System checks if the App is online  
+2.1.0: Runs the draft version of add item if the app is offline  
+2.1.1: System opens up a create item page to receive all initial Owner inputs relevant to the item (such as assigning categories or writing comments) with the option to save item as draft.  
+2.1.2: Owner saves data, and item entry is stored as a draft item.  
+2.1.3: When app gets connectivity, Owner can add draft to inventory  
+2.1.4: System assigns a default geolocation for item when app gets connectivity and saves  
+2.2.0: Runs regular version of add item if the app is not offline.  
 2.2.1: System opens up a create item page to receive all initial Owner inputs relevant to the item (such as 
-assigning categories or writing comments) with the option to add item to inventory.
-2.2.2: Owner submits item to be sent to inventory.
-2.2.3: System assigns a default geolocation for item on save.
-3.0: Item data is reviewed by System to decided item permissions after inventory placement.
+assigning categories or writing comments) with the option to add item to inventory.  
+2.2.2: Owner submits item to be sent to inventory.  
+2.2.3: System assigns a default geolocation for item on save.  
+3.0: Item data is reviewed by System to decided item permissions after inventory placement.  
 4.0: System assigns permissions and tags to item based on Category data and public/private setting and item is added 
-to inventory.  
+to inventory.    
 
 Exceptions  
 None  
