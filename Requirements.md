@@ -663,7 +663,9 @@ US1.01.01, US1.03.01, US03.02.01. US11.02.01, US11.04.01
   
 **Basic Flow**  
 1.0: System checks if the App is online
+
 2.1.0: Runs the draft version of add item if the app is offline
+
 2.1.1: System opens up a create item page to receive all initial Owner inputs relevant to the item (such as assigning categories or writing comments) with the option to save item as draft.
 2.1.2: Owner saves data, and item entry is stored as a draft item.
 2.1.3: When app gets connectivity, Owner can add draft to inventory
