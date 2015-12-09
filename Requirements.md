@@ -702,3 +702,49 @@ US03.01.01, US03.01.02, US03.02.01, US09.03.01
 1.0 Owner selects the "Search for Items Near Me" Button  
 2.0 Owner can Search for specific Item  
 3.0 Nearest item searched will popup for them  
+
+### UC11.03
+**Use Case Name**  
+UserLocationGPS
+**Participating Actor**  
+User  
+**Goal**  
+Be able to determine user's geolocation using GPS
+**Trigger**  
+User Searches for their Geolocation
+**Precondition**  
+User has an account  
+**Postcondition**  
+On success user's geolocation can be seen from GPS
+**Exceptions**  
+User is offline, GPS is offline, GPS is in powersaving mode
+**Related User Stories**  
+US02.04.01, US02.05.01  
+
+**Basic Flow**  
+1.0 Owner goes to their own profile
+2.0 User clicks get geolocation button
+3.0 Using GPS, User's location is set
+
+### UC11.04
+**Use Case Name**  
+EditItemGeolocation
+**Participating Actor**  
+User  
+**Goal**  
+Be able to change geolocation of any item
+**Trigger**  
+User edits their items current geolocation
+**Precondition**  
+User has an inventory, User has atleast one Item in that inventory  
+**Postcondition**  
+On success edited item will now have a new geolocation
+**Exceptions**  
+User is offline, GPS is offline, GPS is in powersaving mode
+**Related User Stories**  
+US01.01.01, US11.01.01  (need more here)
+
+**Basic Flow**  
+1.0 Owner goes to their inventory  
+2.0 User clicks on item they want to edit  
+3.0 Edit item menu opens, allows user to change and set new geolocation  
