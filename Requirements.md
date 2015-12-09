@@ -651,7 +651,7 @@ User
 **Goal**  
 To be able to set a default Lat/Long geolocation for items 
 **Trigger**  
-User selects “Create Account” option  
+User Saves item after creating
 **Precondition**  
 Item is being created  
 **Postcondition**  
@@ -678,4 +678,27 @@ assigning categories or writing comments) with the option to add item to invento
 to inventory.    
 
 Exceptions  
-None  
+None 
+
+### UC11.02
+**Use Case Name**  
+SearchItemLocation  
+**Participating Actor**  
+User  
+**Goal**  
+To be able to search for items near users current location 
+**Trigger**  
+User Searches for Item
+**Precondition**  
+Item is public and has a geolcation 
+**Postcondition**  
+On success item can be seen at a certain distance away
+**Exceptions**  
+User is offline, User searches for invalid name
+**Related User Stories**  
+US03.01.01, US03.01.02, US03.02.01, US09.03.01  
+
+**Basic Flow**  
+1.0 Owner selects the "Search for Items Near Me" Button  
+2.0 Owner can Search for specific Item  
+3.0 Nearest item searched will popup for them  
