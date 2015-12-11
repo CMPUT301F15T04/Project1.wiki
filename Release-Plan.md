@@ -134,7 +134,7 @@
     d. Video Demo should be done by now!  
     e. Peer Reviews  
 
-7. **Assignment Part 6: Future**
+7. **Assignment Part 6: Future**  
     a. Add browse inventory by category functionality  
     b. Add test case for geolocation   
     c. Add offline functionality  
