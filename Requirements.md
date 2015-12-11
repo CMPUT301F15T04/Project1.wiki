@@ -178,7 +178,9 @@ Owner is friends with the friend
 **Postcondition**  
 On success friend is removed from friend list  
 **Exception**  
-Owner is not friends with the other user  
+Owner is not friends with the other user   you for the last halogaf thread closer
+
+but that had me cracking up LOL
 **Related User Stories**  
 US02.03.01  
 **Basic Flow**  
@@ -651,11 +653,11 @@ User
 **Goal**  
 To be able to set a default Lat/Long geolocation for items 
 **Trigger**  
-User Saves item after creating
+User Saves item after creating  
 **Precondition**  
-Item is being created  
+Item is being created    
 **Postcondition**  
-On success a default geolocation is given to the item
+On success a default geolocation is given to the item  
 **Exceptions**  
 None  
 **Related User Stories**  
@@ -688,13 +690,13 @@ User
 **Goal**  
 To be able to search for items near users current location 
 **Trigger**  
-User Searches for Item
+User Searches for Item  
 **Precondition**  
-Item is public and has a geolcation 
+Item is public and has a geolcation  
 **Postcondition**  
-On success item can be seen at a certain distance away
+On success item can be seen at a certain distance away  
 **Exceptions**  
-User is offline, User searches for invalid name
+User is offline, User searches for invalid name  
 **Related User Stories**  
 US03.01.01, US03.01.02, US03.02.01, US09.03.01  
 
@@ -705,19 +707,19 @@ US03.01.01, US03.01.02, US03.02.01, US09.03.01
 
 ### UC11.03
 **Use Case Name**  
-UserLocationGPS
+UserLocationGPS  
 **Participating Actor**  
 User  
 **Goal**  
-Be able to determine user's geolocation using GPS
+Be able to determine user's geolocation using GPS  
 **Trigger**  
-User Searches for their Geolocation
+User Searches for their Geolocation  
 **Precondition**  
 User has an account  
 **Postcondition**  
-On success user's geolocation can be seen from GPS
+On success user's geolocation can be seen from GPS  
 **Exceptions**  
-User is offline, GPS is offline, GPS is in powersaving mode
+User is offline, GPS is offline, GPS is in powersaving mode  
 **Related User Stories**  
 US02.04.01, US02.05.01  
 
@@ -732,17 +734,17 @@ EditItemGeolocation
 **Participating Actor**  
 User  
 **Goal**  
-Be able to change geolocation of any item
+Be able to change geolocation of any item  
 **Trigger**  
-User edits their items current geolocation
+User edits their items current geolocation  
 **Precondition**  
 User has an inventory, User has atleast one Item in that inventory  
 **Postcondition**  
-On success edited item will now have a new geolocation
+On success edited item will now have a new geolocation  
 **Exceptions**  
-User is offline, GPS is offline, GPS is in powersaving mode
+User is offline, GPS is offline, GPS is in powersaving mode  
 **Related User Stories**  
-US01.01.01, US11.01.01  (need more here)
+US01.01.01, US11.01.01  (need more here)  
 
 **Basic Flow**  
 1.0 Owner goes to their inventory  
