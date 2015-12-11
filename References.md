@@ -29,3 +29,9 @@ Spinner Widget TestCase:
 Instrumentation:
 * How to get Activity Status
 * http://developer.android.com/reference/android/app/Instrumentation.html
+
+Server Manager:
+*Setting Http Client Parameters
+*http://stackoverflow.com/questions/693997/how-to-set-httpresponse-timeout-for-android-in-java
+*Elastic Search Demo Code
+*https://github.com/rayzhangcl/ESDemo
