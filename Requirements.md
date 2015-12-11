@@ -769,7 +769,8 @@ On success an account is given the title of top trader based off of most success
 **Exception**  
 No friends  
 **Related User Stories**  
-US04.01.01, US04.03.01, US04.07.01, US04.09.01, 
+US04.01.01, US04.03.01, US04.07.01, US04.09.01  
+  
 **Basic Flow**  
 1.0 User opens "Traders"
 2.0 User opens "Search Friends"
@@ -797,7 +798,8 @@ On success the user is able to successfully clone an item that they own
 No items  
 No friends  
 **Related User Stories**  
-US01.02.01, US01.03.01, US03.01.01, US03.01.02, US03.01.03, US03.02.01, US09.03.01, 
+US01.02.01, US01.03.01, US03.01.01, US03.01.02, US03.01.03, US03.02.01, US09.03.01  
+  
 **Basic Flow**  
 1.0 User opens "Traders"
 2.0 User opens "Search Friends"
