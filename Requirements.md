@@ -750,3 +750,58 @@ US01.01.01, US11.01.01  (need more here)
 1.0 Owner goes to their inventory  
 2.0 User clicks on item they want to edit  
 3.0 Edit item menu opens, allows user to change and set new geolocation  
+
+## Top Traders  
+### UC12.01  
+**Use Case Name**  
+TopTrader  
+**Participating Actor**  
+User  
+**Goal**  
+To be able to see friends and users who are top-traders  
+**Trigger**  
+User selects someones profile who is a "Top Trader"
+**Precondition**  
+User has an account  
+User has friends  
+**Postcondition**  
+On success an account is given the title of top trader based off of most successful trades    
+**Exception**  
+No friends  
+**Related User Stories**  
+US04.01.01, US04.03.01, US04.07.01, US04.09.01, 
+**Basic Flow**  
+1.0 User opens "Traders"
+2.0 User opens "Search Friends"
+3.0 After searching for friend who is a top trader, it will be shown on their account that they are a top trader  
+Exceptions  
+2.1 User has no friends  
+
+## Item Cloning  
+### UC13.01   
+**Use Case Name**  
+ItemClone  
+**Participating Actor**  
+User  
+**Goal**  
+To be able to clone another user's item, if the User owns the item  
+**Trigger**  
+User selects a game that they own from someones profile  
+**Precondition**  
+User has an account  
+User has friends  
+User has a game in their inventory
+**Postcondition**  
+On success the user is able to successfully clone an item that they own      
+**Exception**  
+No items  
+No friends  
+**Related User Stories**  
+US01.02.01, US01.03.01, US03.01.01, US03.01.02, US03.01.03, US03.02.01, US09.03.01, 
+**Basic Flow**  
+1.0 User opens "Traders"
+2.0 User opens "Search Friends"
+3.0 After searching for friend who has a game that they own, User clicks "Clone Game" button  
+Exceptions  
+2.1 User has no friends  
+3.1 User has no games in their inventory  
