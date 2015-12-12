@@ -135,12 +135,10 @@
     e. Peer Reviews  
 
 7. **Assignment Part 6: Future**  
-    a. Add browse inventory by category functionality  
-    b. Add test case for geolocation   
-    c. Add offline functionality  
-    d. Make UI more user friendly    
-    e. Be able to browse/search friend inventory by textual query  
-    f. Add e-mail functionality  
-    g. Implement all geolocation functionality   
+    a. Add test case for geolocation   
+    b. Add offline functionality  
+    c. Make UI more user friendly    
+    d. Add e-mail functionality  
+    e. Implement all geolocation functionality   
 
 8. **Project Complete**
