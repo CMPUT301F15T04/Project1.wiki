@@ -1,6 +1,8 @@
 AddItemActivity
 * Android Spinners:
 * http://developer.android.com/guide/topics/ui/controls/spinner.html
+* Photos:  
+* http://developer.android.com/training/camera/photobasics.html  
 
 EditItemActivity:
 * Saving and Retrieving Spinner Positions
