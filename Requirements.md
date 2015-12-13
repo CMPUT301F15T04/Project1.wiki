@@ -651,7 +651,7 @@ DefaultGeoLocation
 **Participating Actor**  
 User  
 **Goal**  
-To be able to set a default Lat/Long geolocation for items 
+To be able to set a default Lat/Long geolocation for items   
 **Trigger**  
 User Saves item after creating  
 **Precondition**  
@@ -688,7 +688,7 @@ SearchItemLocation
 **Participating Actor**  
 User  
 **Goal**  
-To be able to search for items near users current location 
+To be able to search for items near users current location  
 **Trigger**  
 User Searches for Item  
 **Precondition**  
@@ -705,7 +705,7 @@ US03.01.01, US03.01.02, US03.02.01, US09.03.01
 2.0 Owner can Search for specific Item  
 3.0 Nearest item searched will popup for them  
 
-### UC11.03
+### UC11.03  
 **Use Case Name**  
 UserLocationGPS  
 **Participating Actor**  
