@@ -760,7 +760,7 @@ User
 **Goal**  
 To be able to see friends and users who are top-traders  
 **Trigger**  
-User selects someones profile who is a "Top Trader"
+User selects someones profile who is a "Top Trader"  
 **Precondition**  
 User has an account  
 User has friends  
